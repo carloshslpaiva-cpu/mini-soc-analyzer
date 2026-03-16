@@ -1,12 +1,31 @@
-eventos = [
-    {"ip": "192.168.0.10", "evento": "login_sucesso"},
-    {"ip": "192.168.0.11", "evento": "login_falha"},
-    {"ip": "192.168.0.11", "evento": "login_falha"},
-    {"ip": "192.168.0.11", "evento": "login_falha"},
-    {"ip": "10.0.0.5", "evento": "scan_porta"},
-    {"ip": "10.0.0.5", "evento": "scan_porta"},
-    {"ip": "172.16.0.7", "evento": "login_sucesso"},
-    {"ip": "8.8.8.8", "evento": "acesso_externo"},
+eventos= [
+
+    {"timestamp":"2025-03-10 09:00:10","ip":"192.168.1.10","usuario":"admin","evento":"login","status":"sucesso","porta":22,"servico":"ssh"},
+
+    {"timestamp":"2025-03-10 09:01:12","ip":"192.168.1.15","usuario":"admin","evento":"login","status":"falha","porta":22,"servico":"ssh"},
+
+    {"timestamp":"2025-03-10 09:01:15","ip":"192.168.1.15","usuario":"admin","evento":"login","status":"falha","porta":22,"servico":"ssh"},
+
+    {"timestamp":"2025-03-10 09:01:17","ip":"192.168.1.15","usuario":"admin","evento":"login","status":"falha","porta":22,"servico":"ssh"},
+
+    {"timestamp":"2025-03-10 09:02:03","ip":"10.0.0.25","usuario":"-","evento":"scan_porta","status":"detectado","porta":80,"servico":"http"},
+
+    {"timestamp":"2025-03-10 09:02:05","ip":"10.0.0.25","usuario":"-","evento":"scan_porta","status":"detectado","porta":443,"servico":"https"},
+
+    {"timestamp":"2025-03-10 09:03:20","ip":"172.16.0.5","usuario":"maria","evento":"login","status":"sucesso","porta":443,"servico":"webapp"},
+
+    {"timestamp":"2025-03-10 09:04:33","ip":"8.8.8.8","usuario":"-","evento":"acesso_externo","status":"permitido","porta":80,"servico":"web"},
+
+    {"timestamp":"2025-03-10 09:05:10","ip":"192.168.1.20","usuario":"joao","evento":"login","status":"falha","porta":22,"servico":"ssh"},
+
+    {"timestamp":"2025-03-10 09:05:12","ip":"192.168.1.20","usuario":"joao","evento":"login","status":"falha","porta":22,"servico":"ssh"},
+
+    {"timestamp":"2025-03-10 09:05:14","ip":"192.168.1.20","usuario":"joao","evento":"login","status":"sucesso","porta":22,"servico":"ssh"},
+
+    {"timestamp":"2025-03-10 09:06:50","ip":"203.0.113.50","usuario":"-","evento":"scan_porta","status":"detectado","porta":21,"servico":"ftp"},
+
+    {"timestamp":"2025-03-10 09:07:01","ip":"203.0.113.50","usuario":"-","evento":"scan_porta","status":"detectado","porta":22,"servico":"ssh"}
+
 ]
 
 def contar_eventos(lista_eventos):
